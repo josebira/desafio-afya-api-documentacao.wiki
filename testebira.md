@@ -15,7 +15,7 @@ DevOps
 
 ## 👨🏻‍💻 **Sobre o projeto**
 
-- <p style="color: red;">Objetivo: Exercitar os conhecimentos adquiridos do treinamento
+- <p style="color: red;">**Objetivo:** Exercitar os conhecimentos adquiridos do treinamento
 
 **Meta:**
 
@@ -25,9 +25,11 @@ DevOps
 
 * Criar uma pipeline para provisionar um cluster multi master utilizando a imagem criada na pipeline de infraestrutura 
 
-* Criar uma pipeline para provisionar o banco de dados (dev, stage, prod) que será utilizado nas aplicações que estarão no kubernetes. Esta base de dados, será provisionada em uma instância privada, com acesso a Internet via Nat Gateway na mesma vpc do kubernetes multi master 
+* Criar uma pipeline para provisionar o banco de dados (dev, stage, prod) que será utilizado nas aplicações que estarão no kubernetes. Esta base de 
+  dados, será provisionada em uma instância privada, com acesso a Internet via Nat Gateway na mesma vpc do kubernetes multi master 
 
-* Criar uma pipeline de desenvolvimento para deployar os ambientes de uma aplicação Java (dev, stage, prod) com ligação a um banco de dados mysql-server (utilizar o cluster kubernetes(multi master) provisionado pela pipeline de infraestrutura 
+* Criar uma pipeline de desenvolvimento para deployar os ambientes de uma aplicação Java (dev, stage, prod) com ligação a um banco de dados mysql-server 
+  (utilizar o cluster kubernetes(multi master) provisionado pela pipeline de infraestrutura 
 
 Todo processo será feito via código, utilizando (terraform, ansible, jenkins, shell)
 
@@ -54,6 +56,7 @@ Para ver o **Front-end**, clique aqui: [PomaLabs front-end](https://github.com/j
 - [Ansible](https://www.ansible.com/)
 - [Kubernetes](https://kubernetes.io/pt-br/docs/concepts/overview/what-is-kubernetes/)
 - [Jenkins](https://www.jenkins.io/)
+- [Shell](https://pt.wikipedia.org/wiki/Shell_script)
 
 ## 💻 Iniciando
 

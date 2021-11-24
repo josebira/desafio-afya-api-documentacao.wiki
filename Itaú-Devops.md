@@ -13,7 +13,7 @@ Desafio final Itaú Devops
   <a href="#funcionalidades">Funcionalidades</a>
 </p>
 
-## 👨🏻‍💻 **Sobre o projeto**
+## **Sobre o projeto**
 
  **<p style="color: = red;">Objetivo:** Exercitar os conhecimentos adquiridos do treinamento
 

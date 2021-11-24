@@ -3,7 +3,7 @@
 </h1>
 
 <h3 align="center">
-DevOps
+Desafio final Itaú Devops
 </h3>
 
 <p align="center">
@@ -15,7 +15,7 @@ DevOps
 
 ## 👨🏻‍💻 **Sobre o projeto**
 
-- <p style="color: = red;">**Objetivo:** Exercitar os conhecimentos adquiridos do treinamento
+ **<p style="color: = red;">Objetivo:** Exercitar os conhecimentos adquiridos do treinamento
 
 **Meta:**
 
@@ -38,14 +38,12 @@ Sistema monólito simples onde contém uma área administrativa para administrar
 https://github.com/torneseumprogramador/spring-web-youtube/tree/deploy-docker
 </p>
 
-Para ver o **Front-end**, clique aqui: [PomaLabs front-end](https://github.com/jhsmiranda/desafio-afya-front-end)</br>
-
 ****### 💻 Desenvolvedores****
 - [Leandro de Miranda Mauricio](https://github.com/jhsmiranda)
 - [Juliano de Almeida Teixeira](https://github.com/gustavolening)
 - [Guilherme André Garcia Bueno](https://github.com/fdutrac)
 - [Leandro Sugahara](https://github.com/flipdantas)
-- [Jose Ubiratan S.Nery Jr](https://github.com/flipdantas)
+- [Jose Ubiratan S.Nery Jr](https://github.com/josebira/treinamento-devops)
 
 **## 🚀 Tecnologias**
 
@@ -60,11 +58,12 @@ Para ver o **Front-end**, clique aqui: [PomaLabs front-end](https://github.com/j
 
 ## 💻 Iniciando
 
-- As instruções a seguir irão te guiar para que você crie uma cópia do projeto na sua máquina local.
+- Criamos uma rede totalmente apartada da seguinte forma:
+colar link do video ou 
 
 ### Pré-requisitos
 
-- Configure um banco de dados [PostgreSQL](https://www.postgresql.org/) na sua máquina e crie um novo banco.
+criamoa uma maquina jenkins
 
 **Clone o projeto e acesse a pasta**
 

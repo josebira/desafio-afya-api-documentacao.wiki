@@ -1,5 +1,5 @@
 <h1 align="center">
-<[devops](https://i.imgur.com/Ybq3wEo.png)" title="DevOps" />
+<img src="https://i.imgur.com/Ybq3wEo.png" title="DevOps"
 </h1>
 
 <h3 align="center">

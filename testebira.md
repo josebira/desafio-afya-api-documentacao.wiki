@@ -15,7 +15,7 @@ DevOps
 
 ## 👨🏻‍💻 **Sobre o projeto**
 
-- <p style="color: red;">**Objetivo:** Exercitar os conhecimentos adquiridos do treinamento
+- <p style="color: = red;">**Objetivo:** Exercitar os conhecimentos adquiridos do treinamento
 
 **Meta:**
 

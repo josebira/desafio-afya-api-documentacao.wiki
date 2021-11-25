@@ -3,7 +3,7 @@
 </h1>
 
 <h3 align="center">
-GALOPERA <img src= "https://imgur.com/DATCNy8.png">
+<img src="https://i.imgur.com/DATCNy8.png?1">GALOPERA
 </h3>
 
 <p align="center">

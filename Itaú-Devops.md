@@ -3,7 +3,7 @@
 </h1>
 
 <h3 align="center">
-Desafio final Itaú Devops
+GALOPERA <img src= "https://imgur.com/DATCNy8.png">
 </h3>
 
 <p align="center">

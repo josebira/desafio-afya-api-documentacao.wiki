@@ -19,7 +19,7 @@
 
 **Meta:**
 
-* Criar uma rede isolada para esta aplicação
+* Criar uma rede isolada para esta aplicação - **<p style="color: = green;">Concluido**
 
 * Criar uma pipeline de infraestrutura para provisionar uma imagem que será utilizada em um cluster kubernetes(single master)
 

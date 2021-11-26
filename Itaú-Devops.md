@@ -7,10 +7,10 @@
 </h3>
 
 <p align="center">
-  <a href="#sobre o projeto">Sobre o projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#iniciando">Iniciando</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#funcionalidades">Funcionalidades</a>
+  <a href="#Sobre o projeto">Sobre o projeto</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="#Tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  <a href="#Agradecimentos">Agradecimentos</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
+  
 </p>
 
 ## **Sobre o projeto**
@@ -19,21 +19,20 @@
 
 **Meta:**
 
-* Criar uma rede isolada para esta aplicação - <p style="color: = green;">Concluido</p>
+* Criar uma rede isolada para esta aplicação - **Concluido**
 
-* Criar uma pipeline de infraestrutura para provisionar uma imagem que será utilizada em um cluster kubernetes(single master)
+* Criar uma pipeline de infraestrutura para provisionar uma imagem que será utilizada em um cluster kubernetes(single master)-**Concluido**
 
-* Criar uma pipeline para provisionar um cluster multi master utilizando a imagem criada na pipeline de infraestrutura 
+* Criar uma pipeline para provisionar um cluster multi master utilizando a imagem criada na pipeline de infraestrutura-**Concluido**
 
 * Criar uma pipeline para provisionar o banco de dados (dev, stage, prod) que será utilizado nas aplicações que estarão no kubernetes. Esta base de 
-  dados, será provisionada em uma instância privada, com acesso a Internet via Nat Gateway na mesma vpc do kubernetes multi master 
+  dados, será provisionada em uma instância privada, com acesso a Internet via Nat Gateway na mesma vpc do kubernetes multi master-**Concluido** 
 
 * Criar uma pipeline de desenvolvimento para deployar os ambientes de uma aplicação Java (dev, stage, prod) com ligação a um banco de dados mysql-server 
-  (utilizar o cluster kubernetes(multi master) provisionado pela pipeline de infraestrutura 
+  (utilizar o cluster kubernetes(multi master) provisionado pela pipeline de infraestrutura-**Em Andamento** 
 
-Todo processo será feito via código, utilizando (terraform, ansible, jenkins, shell)
 
-Aplicação:
+**Aplicação:**
 Sistema monólito simples onde contém uma área administrativa para administrar o CRUD de administradores(login, senha, cadastros)
 https://github.com/torneseumprogramador/spring-web-youtube/tree/deploy-docker
 </p>
@@ -52,70 +51,17 @@ https://github.com/torneseumprogramador/spring-web-youtube/tree/deploy-docker
 - [Terraform](https://app.terraform.io/app/getting-started)
 - [Docker](https://hub.docker.com/)
 - [Ansible](https://www.ansible.com/)
+- [Github](https://github.com)
 - [Kubernetes](https://kubernetes.io/pt-br/docs/concepts/overview/what-is-kubernetes/)
 - [Jenkins](https://www.jenkins.io/)
 - [Shell](https://pt.wikipedia.org/wiki/Shell_script)
+- [AWS](Serviços de nuvem – Amazon Web Services (AWS)https://aws.amazon.com)
 
-## 💻 Iniciando
+## 💻 Agradecimentos
 
-- Criamos uma rede totalmente apartada da seguinte forma:
-colar link do video ou 
+- Time Gama Academy - Regina
+- Danilo Aparecido - Professor
+- Itau-Unibanco S.A
+- A todos os calaboradores da Turma 2
 
-### Pré-requisitos
-
-criamoa uma maquina jenkins
-
-**Clone o projeto e acesse a pasta**
-
-```bash
-$ git clone https://github.com/fdutrac/desafio-afya-api/ && cd desafio-afya-api
-```
-
-**Siga as etapas abaixo**
-
-Edite o arquivo "env_example" com as configurações do seu banco de dados:
-
-```
-DB_USER=seu_usuario
-DB_PASSWORD=sua_senha
-DB_HOST=seu_host
-DB_PORT=sua_port
-DB_NAME=nome_do_banco
-JWT_SECRET=seu_segredo
-
-```
-
-```bash
-# Instale as dependências
-$ yarn
-
-# Inicie o client
-$ yarn start
-```
-
-Tudo pronto! Agora, basta acessar a aplicação, disponível em:
-localhost:3000
-
-Documentação dos endpoints disponível na rota:
-localhost:3000/api-docs
-
-Para acessar a API diretamente no seu browser, acesse https://clinica-pomarola-api.herokuapp.com/
-
-## ⚙️ Funcionalidades
-Funcionalidades que o sistema oferece:
-- Cadastro e Login de Usuários
-- Cadastro de Clientes e Especialistas
-- Cadastro de Atendimentos e de Históricos de Prontuários
-- Pesquisa
-	- Busca de atendimentos por Status, Paciente, Especialista, Data de agendamento ou de atendimento
-- Criação de Agendamentos
-- Criptografia de senhas
-- Sistema de autenticação de usuário
-- Validação de requisições
-- Mensagens de erro customizadas *user friendly*
-- Documentação dos endpoints
-
-## 📄 Licença
-
-Este projeto está sob a licença de (PomaLabs).
 
